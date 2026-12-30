@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T07:09:36.706Z",
+        "reason": "Claude triage: the <img> tags (origImg, vecImg, vecImgB, lensO, lensV) have their src set by script once an image is loaded and traced; they are hidden until then"
+      },
+      {
+        "rule": "overused-font",
+        "value": "instrument sans",
+        "createdAt": "2026-12-01T07:09:36.741Z",
+        "reason": "Claude triage: deliberate type system in the user's existing app (Bricolage Grotesque display, Instrument Sans body, IBM Plex Mono data)"
+      }
+    ]
+  }
+}
